@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+tempCodeRunnerFile.py
+
+# Virtual env
+venv/
+.env
+
+# Audio / Video
+*.wav
+*.mp3
+*.mp4
+*.mkv
+
+# Outputs
+separated_audio/
+separated_output/
+pretrained_models/
