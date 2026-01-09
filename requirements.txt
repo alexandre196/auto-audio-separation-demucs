@@ -1,5 +1,6 @@
-torch
-torchaudio
-soundfile
-moviepy
-demucs
+torch>=2.0.1
+torchaudio>=2.0.2
+demucs>=3.0
+moviepy>=1.0.3
+soundfile>=0.12.1
+numpy>=1.24.0
